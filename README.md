@@ -1,4 +1,4 @@
-# Sign-o-Lator 2.0
+# Sign-o-Lator v2.0
 
 Sign-o-Lator recognizes hand signs through a webcam and converts stable predictions into text and speech. It uses MediaPipe hand landmarks and a trained classifier.
 
